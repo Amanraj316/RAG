@@ -1,0 +1,8 @@
+langchain
+langchain-chroma
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-ollama
+python-dotenv
+sentence-transformers
